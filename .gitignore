@@ -7,3 +7,4 @@ dist/
 gpui-kit.d.ts
 jsconfig.json
 demo/platform/target/
+demo/platform/Cargo.lock
