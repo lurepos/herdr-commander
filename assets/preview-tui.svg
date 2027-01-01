@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <!-- Terminal Window Backdrop -->
+  <rect width="600" height="320" rx="12" fill="#0d0e11"/>
+  <rect x="16" y="16" width="568" height="288" rx="8" fill="#12141a" stroke="#2e3440" stroke-width="1.2"/>
+
+  <!-- Top bar / title -->
+  <text x="32" y="39" font-size="12.5" font-weight="700" fill="#88c0d0">Herdr Commander: orders-api</text>
+  <text x="255" y="39" font-size="12" fill="#6c7689">(5/5)</text>
+  <text x="568" y="39" font-size="11" fill="#6c7689" text-anchor="end">TUI</text>
+
+  <!-- Filter box -->
+  <rect x="28" y="50" width="544" height="30" rx="4" fill="#161922" stroke="#4c566a" stroke-width="1"/>
+  <text x="38" y="69" font-size="12" fill="#88c0d0">Filter &gt;</text>
+  <text x="102" y="69" font-size="12" fill="#4c566a">type to filter…</text>
+  <rect x="100" y="58" width="7" height="14" fill="#88c0d0" fill-opacity="0.7"/>
+
+  <!-- Task list box -->
+  <rect x="28" y="88" width="544" height="174" rx="4" fill="#12141a" stroke="#4c566a" stroke-width="1"/>
+
+  <!-- Selected row -->
+  <rect x="31" y="96" width="538" height="28" fill="#232938"/>
+  <text x="40" y="114" font-size="12" font-weight="700" fill="#ebcb8b">▶</text>
+  <text x="58" y="114" font-size="11.5" fill="#81a1c1">[vscode]</text>
+  <text x="128" y="114" font-size="12" font-weight="700" fill="#eceff4">deploy:service</text>
+  <text x="556" y="114" font-size="10.5" fill="#9ca3af" text-anchor="end">env: ${input:target}</text>
+
+  <!-- Row 2 -->
+  <text x="58" y="144" font-size="11.5" fill="#81a1c1">[vscode]</text>
+  <text x="128" y="144" font-size="12" fill="#d8dee9">smoke:health</text>
+  <text x="556" y="144" font-size="10.5" fill="#6c7689" text-anchor="end">curl $API_URL/health</text>
+
+  <!-- Row 3 -->
+  <text x="58" y="174" font-size="11.5" fill="#bf616a">[npm]</text>
+  <text x="128" y="174" font-size="12" fill="#d8dee9">npm: dev</text>
+  <text x="556" y="174" font-size="10.5" fill="#6c7689" text-anchor="end">tsx watch src/server.ts</text>
+
+  <!-- Row 4 -->
+  <text x="58" y="204" font-size="11.5" fill="#a3be8c">[make]</text>
+  <text x="128" y="204" font-size="12" fill="#d8dee9">make: migrate</text>
+  <text x="556" y="204" font-size="10.5" fill="#6c7689" text-anchor="end">sqlx migrate run</text>
+
+  <!-- Row 5 -->
+  <text x="58" y="234" font-size="11.5" fill="#a3be8c">[make]</text>
+  <text x="128" y="234" font-size="12" fill="#d8dee9">make: seed</text>
+  <text x="556" y="234" font-size="10.5" fill="#6c7689" text-anchor="end">./scripts/seed-db.sh</text>
+
+  <!-- Footer key hints -->
+  <text x="32" y="286" font-size="11" fill="#88c0d0">↑↓/jk</text>
+  <text x="72" y="286" font-size="11" fill="#6c7689">Move</text>
+  <text x="120" y="286" font-size="11" fill="#88c0d0">Enter</text>
+  <text x="164" y="286" font-size="11" fill="#6c7689">Select</text>
+  <text x="224" y="286" font-size="11" fill="#88c0d0">Esc/q</text>
+  <text x="268" y="286" font-size="11" fill="#6c7689">Quit</text>
+  <text x="568" y="286" font-size="11" fill="#6c7689" text-anchor="end">new tab · split · pane</text>
+</svg>
